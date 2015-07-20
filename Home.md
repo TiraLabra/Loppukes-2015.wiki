@@ -1,5 +1,6 @@
 # Tietorakenteiden harjoitustyö loppukesä 2015
 
+## kurssisivujen muokkaus kesken, sivuilla lukevat asiat voivat vielä muuttua
 
 ## Ohjaajan sähköpostiosoite
 
