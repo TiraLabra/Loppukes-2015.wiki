@@ -6,7 +6,7 @@
 * tiralabra@gmail.com
 
 ## IRC
-Kurssin IRC-kanava on **##tiralabra** @IRCnet.
+Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
