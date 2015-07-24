@@ -6,10 +6,14 @@ Verkossa on paljon loistavaa, paremmin kuvitettua ja jopa videoilla varustettua 
 
 Alkuun pääsee hyvin seuraamalla GitHubin ohjetta [TryGit](http://try.github.io/) .
 
-Suosittelemme myös lukemaan
+Suosittelemme myös lukemaan:
+
 [Aloita lukemalla GitHubin ohje gitin käytöstä](https://help.github.com/articles/set-up-git)
+
 [Repon luominen githubiin](https://help.github.com/articles/create-a-repo)
+
 [Repositorion forkkaaminen](https://help.github.com/articles/fork-a-repo)
+
 [Kattavan ohjeen kaikkeen](http://git-scm.com/documentation)
 
 Näiden jälkeen voi alla olevaa ohjettakin vilkaista, mutta siinä ei oikeastaan ole enää mitään uutta gitistä. 
@@ -147,5 +151,7 @@ Vastaavasti .gitignore-tiedostoon voi lisätä omia sääntöjä. Jokainen sää
 Säännöistä löytää lisää esimerkkejä osoitteissa:
 
 [http://git-scm.com/docs/gitignore](http://git-scm.com/docs/gitignore)
+
 [https://help.github.com/articles/ignoring-files](https://help.github.com/articles/ignoring-files)
+
 [http://cfmumbojumbo.com/cf/index.cfm/coding/git-giving-files-the-cold-shoulder-gitignore/](http://cfmumbojumbo.com/cf/index.cfm/coding/git-giving-files-the-cold-shoulder-gitignore/)
