@@ -1,4 +1,4 @@
-* Viikko 1: 27.7.-2.8.
+# Viikko 1: 27.7.-2.8.
 ** Ma-ke: henk.koht. tapaaminen ohjaajien kanssa, kesto n. 20 min. Paikan päällä tai verkossa. 
 ** Palautus 1: to 30.7.
 *** Aihe päätetty ja ilmoitettu ohjaajille. Alkutoimenpiteet tehty (rekisteröitymiset, repojen forkkaukset) 
@@ -8,7 +8,7 @@
 *** Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä (ks. ohjeet sivulta Palautukset), ensimmäisellä viikolla vapaaehtoinen.
 
 
-* Viikko 2: 3.8.-9.8.
+# Viikko 2: 3.8.-9.8.
 ** Ma-Pe: "Ohjausta verkossa ja laitoksella"
 
 ** Palautus 2: to 6.8.
@@ -18,7 +18,7 @@
   *** Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi Junit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
 
 
-*Viikko 3: 10.8.-16.8.
+# Viikko 3: 10.8.-16.8.
 ** Ma-Pe: "Ohjausta verkossa ja laitoksella"
 ** Ensimmäiset vertaisarvioinnit jaetaan
 
@@ -29,7 +29,7 @@
   *** Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.
 
 
-*Viikko 4: 17.8.-23.8.
+# Viikko 4: 17.8.-23.8.
 ** Ma-Pe: "Ohjausta verkossa ja laitoksella"
 
 ** Palautus 4:20.8.
@@ -39,7 +39,7 @@
  *** Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.  Aloitettu suorituskykytestaus.
  
 
-*Viikko 5: 24.8.-30.8.
+# Viikko 5: 24.8.-30.8.
 ** Ma-Pe: "Ohjausta verkossa ja laitoksella"
 ** Toiset vertaisarvioinnit jaetaan
 ** !! Ke 26.8. Demotilaisuus !!
@@ -50,7 +50,7 @@
  *** Ohjelma: Kaikki tietorakenteet ja algoritmit toteutettu itse. 
  *** Testaus: Koodin *kattava* JUnit (tai vastaava) testaus. Suorituskykytestaus lähes valmis.
 
-*Viikko 6:
+# Viikko 6:
 ** Ma-Pe: "Ohjausta verkossa ja laitoksella"
 ** Työn loppuhiontaa
 ** LOPULLINEN PALAUTUS 6.9.
@@ -58,7 +58,7 @@
 ** Palautus 6:
 *** LOPULLINEN PALAUTUS kuten muillakin viikoilla - pull request repoon josta forkkasit - kirjoita otsikkoon 
 
-* LOPULLINEN PALAUTUS
+# LOPULLINEN PALAUTUS
 
 ** Dokumentaatio: 
 *** 100% kattava JavaDoc (tai muu ohjaajan kanssa sovittu kommentointi)
@@ -76,10 +76,3 @@
 *** Koodin *kattava* JUnit (tai vastaava) testaus
 *** Dokumentoitu koodin testaus. 
 *** Graafinen esitys aikavaativuuksien toteutumisesta empiirisen testauksen perusteella.
-
- 
-
- 
-
-
-
