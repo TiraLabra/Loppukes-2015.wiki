@@ -46,7 +46,7 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
    * Käyttöohje 2 p
 
 * Vertaisarvioinnit 2 * 3p = 6 p
-* Viikkopalautukset 7 * 2p = 14 p
+* Viikkopalautukset 6 x2p = 14 p
 
 (Yhteensä 60 p)
 
