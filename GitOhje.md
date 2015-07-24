@@ -4,7 +4,7 @@ Git on laajalti käytetty versionhallinnan työkalu, jota tarvitset esimerkiksi 
 
 Verkossa on paljon loistavaa, paremmin kuvitettua ja jopa videoilla varustettua kunnollista materiaalia gitin käytöstä. Suosittelemme ennemmin tutustumaan siihen, mikäli englanninkielinen materiaali ei tuota liikaa vaikeuksia.
 
-Alkuun pääsee hyvin seuraamalla GitHubin ohjetta "TryGit":http://try.github.io/ .
+Alkuun pääsee hyvin seuraamalla GitHubin ohjetta [TryGit](http://try.github.io/) .
 
 Suosittelemme myös lukemaan
 "Aloita lukemalla GitHubin ohje gitin käytöstä":https://help.github.com/articles/set-up-git
