@@ -1,7 +1,7 @@
-#Viikko 1: 27.7.-2.8.
-##Ma-ke: henk.koht. tapaaminen ohjaajien kanssa, kesto n. 20 min. Paikan päällä tai verkossa. 
-##Palautus 1: to 30.7.
-###Aihe päätetty ja ilmoitettu ohjaajille. Alkutoimenpiteet tehty (rekisteröitymiset, repojen forkkaukset) 
+*Viikko 1: 27.7.-2.8.
+**Ma-ke: henk.koht. tapaaminen ohjaajien kanssa, kesto n. 20 min. Paikan päällä tai verkossa. 
+**Palautus 1: to 30.7.
+***Aihe päätetty ja ilmoitettu ohjaajille. Alkutoimenpiteet tehty (rekisteröitymiset, repojen forkkaukset) 
 *** Dokumentaatio: Määrittelydokumentti valmis. 
 *** Viikkoraportti numero 1: Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä (ks. "Palautukset":Palautukset)
 *** Versionhallinta: Forkattu repopohja githubista. Alustettu versionhallinta (esim. Github), lähetetty ohjaajalle tieto sijainnista. Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään!
