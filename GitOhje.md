@@ -7,10 +7,10 @@ Verkossa on paljon loistavaa, paremmin kuvitettua ja jopa videoilla varustettua 
 Alkuun pääsee hyvin seuraamalla GitHubin ohjetta [TryGit](http://try.github.io/) .
 
 Suosittelemme myös lukemaan
-"Aloita lukemalla GitHubin ohje gitin käytöstä":https://help.github.com/articles/set-up-git
-"Repon luominen githubiin":https://help.github.com/articles/create-a-repo
-"Repositorion forkkaaminen":https://help.github.com/articles/fork-a-repo
-"Kattavan ohjeen kaikkeen":http://git-scm.com/documentation
+[Aloita lukemalla GitHubin ohje gitin käytöstä](https://help.github.com/articles/set-up-git)
+[Repon luominen githubiin](https://help.github.com/articles/create-a-repo)
+[Repositorion forkkaaminen](https://help.github.com/articles/fork-a-repo)
+[Kattavan ohjeen kaikkeen](http://git-scm.com/documentation)
 
 Näiden jälkeen voi alla olevaa ohjettakin vilkaista, mutta siinä ei oikeastaan ole enää mitään uutta gitistä. 
 
@@ -18,14 +18,14 @@ Näiden jälkeen voi alla olevaa ohjettakin vilkaista, mutta siinä ei oikeastaa
 Alkuperäinen ohje: Mika Huttunen ja Silja Polvi
 
 
-*Huomaa:* Lyhyemmät ohjeet löydät "OhTu-kurssin harjoituksista.":https://wiki.helsinki.fi/display/ohtu2012/laskari1
+*Huomaa:* Lyhyemmät ohjeet löydät [OhTu-kurssin harjoituksista.](https://wiki.helsinki.fi/display/ohtu2012/laskari1)
 
 ### Aloittaminen
 
 *ÄLÄ* käytä Netbeansin tarjoamaa Git-lisäosaa *ÄLÄKÄ* graafisia ohjelmia. Tähän asti kaikki kurssilla päivän koodaustyönsä menettäneiden ongelmat ovat johtuneet näistä. Käytä aina Linuxissa/OSX:ssä terminaalia tai Windowsissa Git Bashia, ja tee Commitit sekä Pushit käsin.
 
-1.  Jos et ole koulun koneella ja koneessasi ei ole valmiiksi Gitiä, voit ladata sen täältä: "http://help.github.com/win-set-up-git/":http://help.github.com/win-set-up-git/. Ohje on Windowsille, mutta sen alussa on linkit myös muita käyttöjärjestelmiä varten.
-2.  Mene osoitteeseen "Github.com/plans":www.Github.com/plans
+1.  Jos et ole koulun koneella ja koneessasi ei ole valmiiksi Gitiä, voit ladata sen täältä: [http://help.github.com/win-set-up-git/](http://help.github.com/win-set-up-git/). Ohje on Windowsille, mutta sen alussa on linkit myös muita käyttöjärjestelmiä varten.
+2.  Mene osoitteeseen [Github.com/plans](www.Github.com/plans)
 3.  Paina oikealla ylhäällä olevaa nappia “Create a free account”
 4.  Täytä vaadittavat neljä kenttää ja klikkaa “Create an account”
 5.  Paina oikealla olevaa harmaata nappia “New repository”
@@ -36,11 +36,11 @@ Alkuperäinen ohje: Mika Huttunen ja Silja Polvi
 
 ### SSH-avaimen luominen omalla koneella
 
-Katso ohje "tästä":https://help.github.com/articles/generating-ssh-keys. Mikäli latasit Gitin yllä olevan linkin takaa Githubin sivuilta, käytä komentorivinä Git Bashia!
+Katso ohje [tästä](https://help.github.com/articles/generating-ssh-keys). Mikäli latasit Gitin yllä olevan linkin takaa Githubin sivuilta, käytä komentorivinä Git Bashia!
 
 ### SSH-avaimen luominen laitoksen koneella
 
-*Huomaa:* Laitoksen sivuilla on tähänkin vähän lyhyemmät "ohjeet":http://www.cs.helsinki.fi/group/kuje/compfac/ssh_avain.html.
+*Huomaa:* Laitoksen sivuilla on tähänkin vähän lyhyemmät [ohjeet](http://www.cs.helsinki.fi/group/kuje/compfac/ssh_avain.html).
 SSH-avaimen luominen ei ole pakollista, mutta helpottaa versionhallinnan käyttöä. Toisinaan joillakin henkilöillä Github on evännyt yhteydenotot ilman SSH-avaimen luomista.
 
 1.  Avaa komentorivi (Konsole tai Terminal)
@@ -146,6 +146,6 @@ Vastaavasti .gitignore-tiedostoon voi lisätä omia sääntöjä. Jokainen sää
 
 Säännöistä löytää lisää esimerkkejä osoitteissa:
 
-"http://git-scm.com/docs/gitignore":http://git-scm.com/docs/gitignore
-"https://help.github.com/articles/ignoring-files":https://help.github.com/articles/ignoring-files
-"http://cfmumbojumbo.com/cf/index.cfm/coding/git-giving-files-the-cold-shoulder-gitignore/":http://cfmumbojumbo.com/cf/index.cfm/coding/git-giving-files-the-cold-shoulder-gitignore/
+[http://git-scm.com/docs/gitignore](http://git-scm.com/docs/gitignore)
+[https://help.github.com/articles/ignoring-files](https://help.github.com/articles/ignoring-files)
+[http://cfmumbojumbo.com/cf/index.cfm/coding/git-giving-files-the-cold-shoulder-gitignore/](http://cfmumbojumbo.com/cf/index.cfm/coding/git-giving-files-the-cold-shoulder-gitignore/)
