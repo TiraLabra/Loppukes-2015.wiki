@@ -53,7 +53,7 @@
 * LOPULLINEN PALAUTUS 6.9.
 
 * Palautus 6:
-    * LOPULLINEN PALAUTUS kuten muillakin viikoilla - pull request repoon josta forkkasit - kirjoita otsikkoon 
+    * palautus kuten muillakin viikoilla - pull request repoon josta forkkasit - kirjoita otsikkoon LOPULLINEN PALAUTUS
 
 # LOPULLINEN PALAUTUS
 * Dokumentaatio: 
