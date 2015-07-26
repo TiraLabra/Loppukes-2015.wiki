@@ -1,15 +1,17 @@
-Viikottaiset palautukset tehdään tekemällä [pull request](https://help.github.com/articles/using-pull-requests) repoon, jonka forkkasit. Pull requestin jälkeen ohjelmasi testit ajataan travis-ci:ssä.
+## Viikkoraportin kirjoitus
+Raportti on noin puolesta sivusta kahteen sivua pitkä. Raportti palautetaan aina viikkopalautuksen yhteydessä sijoitettuna samaan kansioon muun dokumentaation kanssa ja nimetään selkeästi esim. Viikkoraportti 1.
+
+Raportti tulee laatia käyttäen mark downia tai palauttaa pdf:nä.
+
+Voit kirjoittaa viikkoraporttia joko jokaisen kehityspäivän jälkeen lyhyesti, tai kerran/useamman kerran viikon aikana pidemmällä tekstillä.
+ 
+Vastaa kirjoituksessa esimerkiksi seuraaviin kysymyksiin:
+- Mitä olen tehnyt tällä viikolla?
+- Miten ohjelma on edistynyt?
+- Mitä opin tällä viikolla / tänään?
+- Mikä jäi epäselväksi tai tuottanut vaikeuksia? Vastaa tähän kohtaan rehellisesti, koska saat tarvittaessa apua tämän kohdan perusteella.
+- Mitä teen seuraavaksi?
+ 
+Voit sisällyttää viikkoraporttin myös palautetta tai kysymyksiä kurssin ohjaajille, kysymyksiin pyritään vastaamaan viikkopalautteessa.
 
 Saat viikottaista palautetta [labtoolin](http://tiralabtool.herokuapp.com/) avulla.
-
-Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä seuraavasti:
-- Mitä opin tällä viikolla
-- Missä onnistuin, mitä sain aikaiseksi?
-- Mikä jäi epäselväksi? Vastaa tähän kohtaan rehellisesti, koska tarjoamme sinulle tarvittaessa apua tämän kohdan perusteella.
-- Miten ohjelma on edistynyt?
-- Mitä teen seuraavaksi?
-
-Muista kuitenkin, että pull requestien viestit näkyvät kaikille!
-
-
-LOPULLINEN PALAUTUS  – pull request repoon josta forkkasit – kirjoita otsikkoon LOPULLINEN PALAUTUS
