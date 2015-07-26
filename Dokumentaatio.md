@@ -28,7 +28,7 @@ Huomaa että jokaisen dokumentin pituus on n. 1-2 A4, poislukien kuvat ja tauluk
 #### Käyttöohje
 * Miten ohjelma suoritetaan, miten eri toiminnallisuuksia käytetään
 * Minkä muotoisia syötteitä ohjelma hyväksyy
-* Missä kansiossa on jar ja ajamiseen tarvittavat testitiedostot.
+* Missä hakemistossa on jar ja ajamiseen tarvittavat testitiedostot.
  
 #### Testausdokumentti
 * Mitä on testattu, miten tämä tehtiin
