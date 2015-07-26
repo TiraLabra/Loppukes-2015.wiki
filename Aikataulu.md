@@ -4,7 +4,7 @@
 * Palautus 1: to 30.7.
     * Aihe päätetty ja ilmoitettu ohjaajille. 
     * Dokumentaatio: Määrittelydokumentti valmis. 
-    * Viikkoraportti numero 1: Kirjoita ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
+    * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
     * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään!
     * Kirjauduttu labtooliin: [http://tiralabtool.herokuapp.com/](http://tiralabtool.herokuapp.com/)
 
