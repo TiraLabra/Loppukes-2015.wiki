@@ -63,6 +63,7 @@
          * Toteutusdokumentti
          * Testausdokumentti
          * Viikkoraportit
+         * Käyttöohje
 
 * Ohjelma: 
     * Kaikki tietorakenteet ja algoritmit toteutettu itse. 
