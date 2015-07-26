@@ -20,6 +20,7 @@
 # Viikko 3: 10.8.-16.8.
 * Ma-Pe: "Ohjausta verkossa ja laitoksella"
 * Ensimmäiset vertaisarvioinnit jaetaan
+* Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
 
 * Palautus 3: to 13.8.
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
