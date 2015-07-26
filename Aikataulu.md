@@ -1,7 +1,7 @@
 # Viikko 1: 27.7.-2.8.
 * Ma-ke: henk.koht. tapaaminen ohjaajien kanssa, kesto n. 20 min. Paikan päällä tai verkossa. 
 
-* Palautus 1: to 30.7.
+* Palautus 1: to 30.7. klo 23.59
     * Aihe päätetty ja ilmoitettu ohjaajille. 
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
@@ -11,7 +11,7 @@
 # Viikko 2: 3.8.-9.8.
 * Ma-Pe: "Ohjausta verkossa ja laitoksella"
 
-* Palautus 2: to 6.8.
+* Palautus 2: to 6.8. klo 23.59
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus javan valmista kalustoa käyttäen.
@@ -22,7 +22,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan
 * Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
 
-* Palautus 3: to 13.8.
+* Palautus 3: to 13.8. klo 23.59
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
     * Viikkoraportti numero 3
     * Ohjelma: Ydinalue valmis, aloitettu omien tietorakenteiden toteutus.
@@ -31,7 +31,7 @@
 # Viikko 4: 17.8.-23.8.
 * Ma-Pe: "Ohjausta verkossa ja laitoksella"
 
-* Palautus 4:20.8.
+* Palautus 4: to 20.8. klo 23.59
     * Dokumentaatio: 100% kattava JavaDoc. Aloitettu toteutus- ja testausdokumentaatio.
     * Viikkoraportti numero 4
     * Ohjelma: Tietorakenteiden toteutus suurinpiirtein valmiina.
@@ -42,7 +42,7 @@
 * Toiset vertaisarvioinnit jaetaan
 * Ke 26.8. Demotilaisuus
 
-* Palautus 5: to 27.8.
+* Palautus 5: to 27.8. klo 23.59
    * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc. Lähes valmiit dokumentit. Toteutus- ja testausdokumentaatio.
    * Viikkoraportti numero 5
    * Ohjelma: Kaikki tietorakenteet ja algoritmit toteutettu itse. 
@@ -53,8 +53,7 @@
 * Työn loppuhiontaa
 * LOPULLINEN PALAUTUS 6.9.
 
-* Palautus 6:
-    * palautus kuten muillakin viikoilla
+* Palautus 6: su 6.9. klo 23.59
 
 # LOPULLINEN PALAUTUS
 * Dokumentaatio: 
