@@ -1,4 +1,4 @@
-Huom: kaikki dokumentit palautetaan joko GitHubin tukemassa markup muodossa, katso tuetut formaatit [täältä](https://github.com/github/markup) tai .pdf-muodossa!
+Huom: kaikki dokumentit palautetaan joko GitHubin tukemassa markup muodossa, katso tuetut formaatit [täältä](https://github.com/github/markup) tai .pdf-muodossa! Sijoita dokumentit omaan hakemistoonsa projektin juureen.
  
 Koodin lisäksi tehtävänä on neljä dokumenttia: määrittelydokumentti, toteutusdokumentti, käyttöohje ja testausdokumentti. Dokumenttien merkitys kurssilla on kuitenkin vähäisempi; olennainen asia on toimiva ja tehokas koodi! Työn tekemisessä ja arvostelussa painotetaan laitoksen muita harjoitustöitä vähemmän dokumentointia. Ohjelmakoodin on kuitenkin oltava mahdollisimman selkeää, metodien on oltava lyhyitä, luokkien, muuttujien ja metodien on oltava kuvaavasti nimettyjä ja ohjelman rakenteen muutenkin kaikin puolin selkeä.
  
