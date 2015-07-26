@@ -14,4 +14,4 @@ Vastaa kirjoituksessa esimerkiksi seuraaviin kysymyksiin:
  
 Voit sisällyttää viikkoraporttin myös palautetta tai kysymyksiä kurssin ohjaajille, kysymyksiin pyritään vastaamaan viikkopalautteessa.
 
-Saat viikottaista palautetta [labtoolin](http://tiralabtool.herokuapp.com/) avulla.
+## Saat viikottaista palautetta [labtoolin](http://tiralabtool.herokuapp.com/) avulla.
