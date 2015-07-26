@@ -7,7 +7,6 @@ Projektisi alta löydät otsikossa mainitun tiedoston sijainnista `Project Files
 
 Tähän tiedostoon voi halutessaan määrittää haluamansa kirjastot, joista projekti on riippuvainen. Aivan kuten äskenkin, koodiisi lähempää tuttavuutta tekevän tarvitsee vain painaa yhtä nappia ja Maven lataa pom.xml:ssä määritellyt asiat käyttäjän koneelle käyttövalmiiksi eikä muuta säätämistä tarvita. Mavenia voi myös käyttää komentorivin kautta, joka on varsin hauskaa ja vaivatonta, siitä enemmän [täältä](https://github.com/mluukkai/ohtu2013/wiki/laskari-1#5-maven).
 
-(vain tiedoksi)
 ### Uuden projektin luominen:
 Valitse NetBeansista `File -> New Project -> Maven -> Java Application`
 * Project name: Harjoitustyösi nimi
