@@ -26,8 +26,6 @@ Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu s
 Kursilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Oppimismatriisin tiedoista poiketen, opiskelja valitsee ratkaistavan ongelman yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa.
  
 Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot.
-
-Mahdollisuus ohjaukseen laitoksella on olemassa, käytännöistä tarkemmin aloitusluennolla. 
  
 Ohjelma toteutetaan **ohjaajan hyväksymällä** kielellä (esim. Java, Python, jne.), sen ohjelmointikäytänteitä noudattaen. 
 
