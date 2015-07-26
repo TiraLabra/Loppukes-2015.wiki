@@ -1,0 +1,3 @@
+Demotilaisuus on melko vapaamuotoinen. Kukin opiskelija esittelee muulle ryhmälle omaa projektiaan, kertoo sen kehitysprosessista tai aiheen taustalla olevasta teoriasta. Opiskelija voi halutessaan tehdä demoa varten esityksen käyttäen haluaamaansa esitysgrafiikkaa, mutta se ei ole välttämätöntä. Demotilaisuus on pakollinen osa kurssia. Jokaisen täytyy osallistua yhteen demotilaisuuteen.
+
+Jos et pääse demotilaisuuteen ota yhteyttä ohjaajiin.
