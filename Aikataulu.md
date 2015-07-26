@@ -6,7 +6,7 @@
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
     * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
-    * Kirjauduttu labtooliin: [http://tiralabtool.herokuapp.com/](http://tiralabtool.herokuapp.com/)
+    * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)
 
 # Viikko 2: 3.8.-9.8.
 * Ma-Pe: "Ohjausta verkossa ja laitoksella"
@@ -54,7 +54,7 @@
 * LOPULLINEN PALAUTUS 6.9.
 
 * Palautus 6:
-    * palautus kuten muillakin viikoilla, kirjoita otsikkoon LOPULLINEN PALAUTUS
+    * palautus kuten muillakin viikoilla
 
 # LOPULLINEN PALAUTUS
 * Dokumentaatio: 
