@@ -2,9 +2,9 @@
 * Ma-ke: henk.koht. tapaaminen ohjaajien kanssa, kesto n. 20 min. Paikan päällä tai verkossa. 
 
 * Palautus 1: to 30.7.
-    * Aihe päätetty ja ilmoitettu ohjaajille. Alkutoimenpiteet tehty (rekisteröitymiset, repojen forkkaukset) 
+    * Aihe päätetty ja ilmoitettu ohjaajille. 
     * Dokumentaatio: Määrittelydokumentti valmis. 
-    * Viikkoraportti numero 1: Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä (ks. [Palautukset](Palautukset))
+    * Viikkoraportti numero 1: Kirjoita ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
     * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään!
     * Kirjauduttu labtooliin: [http://tiralabtool.herokuapp.com/](http://tiralabtool.herokuapp.com/)
 
@@ -13,7 +13,7 @@
 
 * Palautus 2: to 6.8.
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
-    * Viikkoraportti numero 2: Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä (ks. [Palautukset](Palautukset))
+    * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus javan valmista kalustoa käyttäen.
     * Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi Junit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
 
@@ -53,7 +53,7 @@
 * LOPULLINEN PALAUTUS 6.9.
 
 * Palautus 6:
-    * palautus kuten muillakin viikoilla - pull request repoon josta forkkasit - kirjoita otsikkoon LOPULLINEN PALAUTUS
+    * palautus kuten muillakin viikoilla, kirjoita otsikkoon LOPULLINEN PALAUTUS
 
 # LOPULLINEN PALAUTUS
 * Dokumentaatio: 
