@@ -13,7 +13,7 @@
 
 * Palautus 2: to 6.8.
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
-    * Viikkoraportti numero 2: Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä (ks. "Palautukset":Palautukset)
+    * Viikkoraportti numero 2: Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä (ks. [Palautukset](Palautukset))
     * Ohjelma: Aloitettu ydinalueen toteutus javan valmista kalustoa käyttäen.
     * Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi Junit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
 
