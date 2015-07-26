@@ -5,7 +5,8 @@
     * Aihe päätetty ja ilmoitettu ohjaajille. Alkutoimenpiteet tehty (rekisteröitymiset, repojen forkkaukset) 
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kommentoi pull requestiin ajatuksia ohjelmasi edistymisestä (ks. "Palautukset":Palautukset)
-    * Versionhallinta: Alustettu versionhallinta (esim. Github), lähetetty ohjaajalle tieto sijainnista. Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään!
+    * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään!
+    * Kirjauduttu labtooliin: [http://tiralabtool.herokuapp.com/](http://tiralabtool.herokuapp.com/)
 
 # Viikko 2: 3.8.-9.8.
 * Ma-Pe: "Ohjausta verkossa ja laitoksella"
