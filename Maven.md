@@ -1,8 +1,5 @@
 Nopeat ohjeet Java-projektin luomiseen käyttäen [Mavenia](http://maven.apache.org/). Huom. Mavenia ei ole pakko käyttää tällä kurssilla, paitsi jos käytät ulkopuolisia kirjastoja.
 
-Forkattavassa repossa on myös maven projekti, jota toivomme käytettävän, mikäli mavenia aikoo käyttää.
-
-
 Sinulle aukeaa seuraavaksi tavalliselta vaikuttava projekti, jossa kaikki näyttää toimivan aivan kuten ennenkin. Voit nyt huoletta aloittaa koodaamisen, sillä enempää konfiguraatiota sinun tuskin tarvitsee tehdä. Lue kuitenkin ohjeita vielä hieman eteenpäin.
 
 ### pom.xml
