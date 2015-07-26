@@ -1,6 +1,17 @@
 # Tietorakenteiden harjoitustyö loppukesä 2015
 
-## kurssisivujen muokkaus kesken, sivuilla lukevat asiat voivat vielä muuttua
+## Varaa aika aloituskeskusteluun: [http://loppukesantiralabra.simplybook.me/](http://loppukesantiralabra.simplybook.me/)
+
+Tapaamisessa pohditaan aihetta ja käydään läpi kurssin keskeisiä asioita ja tavoitteita. Pyri mahdollisuuksien mukaan miettimään aihetta jo etukäteen.
+
+Tapaaminen valintasi mukaan joko paikan päällä Kumpulassa (2. kerroksen kulmasohva) tai verkossa. Verkossa onnistuu Skype, Google hangouts tai IRC. Ilmoita tämä varauksen yhteydessä nimikenttään. Varauksen yhteydessä s-posti on pakollinen, puhelinnumero ei (mutta saa antaa ongelmatilaiteita varten halutessaan).
+
+Jos haluat tapaamisen verkossa niin ilmoita itsesi muodossa:
+
+[Nimi] - [haluttu tapaamistapa] - [käyttäjätunnuksesi jolla saamme yhteyttä] 
+Esim. Kristiina - IRC - teashark
+
+Jos mikään aika ei käy, laita ohjaajille sähköpostia.
 
 ## Ohjaajan sähköpostiosoite
 
