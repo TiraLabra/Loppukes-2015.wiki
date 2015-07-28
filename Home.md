@@ -55,7 +55,7 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
    * Testaus 3 p
    * Käyttöohje 2 p
 
-* Vertaisarvioinnit 2 * 3 p = 5 p
+* Vertaisarvioinnit 2 * 2,5 p = 5 p
 * Viikkopalautukset 5 x 3 p = 15 p
 
 (Yhteensä 60 p)
