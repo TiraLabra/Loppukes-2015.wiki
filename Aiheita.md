@@ -25,6 +25,7 @@ Tietorakenteita on monenlaisia, mikä olisi paras kuhunkin ongelmaan? Vertaile n
 ###Salaus ja Tietoturva
 Tietoturva on tänä päivänä tärkeämpää kuin koskaan monien toimintojemme siirryttyä verkkoon. Salausta voi tehdä monilla eri tavoin ja moniin käyttötarkoituksiin, oheinen sivusta tarjoaa paljon luettavaa aiheesta: http://en.m.wikipedia.org/wiki/Topics_in_cryptography
 
+Salauksia ja tiivistyksiä voi myös purkaa - katso linkin takaa mitä kaikkea voikaan keksiä: http://rumkin.com/tools/
 
 ###Signaalinkäsittely (kuva, ääni)
 Toteuta yksi (tai useampi, riippuen vaativuudesta) signaalinkäsittelyalgoritmi ja raportoi tuloksista. Useat signaalinkäsittelyn algoritmit hyödyntävät matriisilaskentaa ja lineaarialgebraa, joten niiden tunteminen on hyödyksi.
