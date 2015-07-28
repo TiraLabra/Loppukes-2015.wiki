@@ -41,7 +41,8 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
 * Testaa ja raportoi muutaman optimoinnin/muutoksen tuoma vaihtelu ohjelman suorituskykyyn.
 * Voiko algoritmin aikavaativuutta parantaa lisäämällä tilavaativuutta? Miten?
 
-## Arvosteluperusteet 
+## Arvosteluperusteet
+ 
 * Ohjelma: 30 p
    * Toimivuus 10 p
    * Testaus 10 p
@@ -54,8 +55,8 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
    * Testaus 3 p
    * Käyttöohje 2 p
 
-* Vertaisarvioinnit 2 * 3p = 6 p
-* Viikkopalautukset 6 x2p = 14 p
+* Vertaisarvioinnit 2 * 3 p = 5 p
+* Viikkopalautukset 5 x 3 p = 15 p
 
 (Yhteensä 60 p)
 
