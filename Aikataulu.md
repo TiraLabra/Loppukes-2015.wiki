@@ -9,7 +9,10 @@
     * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)
 
 # Viikko 2: 3.8.-9.8.
-* Ma-Pe: "Ohjausta verkossa ja laitoksella"
+* Ma: 14-16 Paikan Päällä - Noora
+* Ti: 10-12 IRC - Kristiina/Noora
+* Ke: 15-17 Paikan Päällä - Kristiina
+* To: 10-12 IRC - Kristiina/Noora
 
 * Palautus 2: to 6.8. klo 23.59
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
@@ -18,7 +21,7 @@
     * Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi Junit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
 
 # Viikko 3: 10.8.-16.8.
-* Ma-Pe: "Ohjausta verkossa ja laitoksella"
+* Ma-To: "Ohjausta verkossa ja laitoksella"
 * Ensimmäiset vertaisarvioinnit jaetaan
 * Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
 
@@ -29,7 +32,7 @@
     * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.
 
 # Viikko 4: 17.8.-23.8.
-* Ma-Pe: "Ohjausta verkossa ja laitoksella"
+* Ma-To: "Ohjausta verkossa ja laitoksella"
 
 * Palautus 4: to 20.8. klo 23.59
     * Dokumentaatio: 100% kattava JavaDoc. Aloitettu toteutus- ja testausdokumentaatio.
@@ -38,7 +41,7 @@
     * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.  Aloitettu suorituskykytestaus.
  
 # Viikko 5: 24.8.-30.8.
-* Ma-Pe: "Ohjausta verkossa ja laitoksella"
+* Ma-To: "Ohjausta verkossa ja laitoksella"
 * Toiset vertaisarvioinnit jaetaan
 * Ke 26.8. Demotilaisuus
 
@@ -49,7 +52,7 @@
    * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus. Suorituskykytestaus lähes valmis.
 
 # Viikko 6:
-* Ma-Pe: "Ohjausta verkossa ja laitoksella"
+* Ma-To: "Ohjausta verkossa ja laitoksella"
 * Työn loppuhiontaa
 * LOPULLINEN PALAUTUS 6.9.
 
