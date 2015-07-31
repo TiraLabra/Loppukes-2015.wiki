@@ -1,5 +1,7 @@
 # Tietorakenteiden harjoitustyö loppukesä 2015
 
+## Muista ilmoittaa repositoriosi osoite tiralabtoolin kautta: [Tiralabtool](http://tiralabtool.herokuapp.com)
+
 ## Jos sinulla ei ole vielä aihetta, laita sähköpostia ohjaajille. Kurssille ehtii vielä hyvin mukaan!
 
 ## Ohjaajan sähköpostiosoite
