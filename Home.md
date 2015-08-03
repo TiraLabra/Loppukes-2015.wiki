@@ -1,8 +1,8 @@
 # Tietorakenteiden harjoitustyö loppukesä 2015
 
-## Muista ilmoittaa repositoriosi osoite tiralabtoolin kautta: [Tiralabtool](http://tiralabtool.herokuapp.com)
+## Ohjausta tällä viikolla Exactumin kakkoskerroksen kulmasohvalla/viereisillä tietokoneilla: ma klo 14-16 ja ke klo 15-17
 
-## Jos sinulla ei ole vielä aihetta, laita sähköpostia ohjaajille. Kurssille ehtii vielä hyvin mukaan!
+## Muista ilmoittaa repositoriosi osoite tiralabtoolin kautta: [Tiralabtool](http://tiralabtool.herokuapp.com)
 
 ## Ohjaajan sähköpostiosoite
 
