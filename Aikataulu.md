@@ -21,7 +21,11 @@
     * Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi Junit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
 
 # Viikko 3: 10.8.-16.8.
-* Ma-To: "Ohjausta verkossa ja laitoksella"
+* Ma: 14-16 Paikan Päällä - Noora
+* Ti: 10-12 IRC - Kristiina/Noora
+* Ke: 15-17 Paikan Päällä - Kristiina
+* To: 10-12 IRC - Kristiina/Noora
+
 * Ensimmäiset vertaisarvioinnit jaetaan
 * Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
 
