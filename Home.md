@@ -2,8 +2,6 @@
 
 ## Ohjausta tällä viikolla Exactumin kakkoskerroksen kulmasohvalla/viereisillä tietokoneilla: ma klo 14-16 ja ke klo 15-17
 
-## Muista ilmoittaa repositoriosi osoite tiralabtoolin kautta: [Tiralabtool](http://tiralabtool.herokuapp.com)
-
 ## Ohjaajan sähköpostiosoite
 
 * tiralabra@gmail.com
