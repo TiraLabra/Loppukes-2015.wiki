@@ -36,9 +36,14 @@
     * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.
 
 # Viikko 4: 17.8.-23.8.
-* Ma-To: "Ohjausta verkossa ja laitoksella"
+* Ma: 14-16 Paikan Päällä - Noora
+* Ti: 10-12 IRC - Kristiina/Noora
+* Ke: 15-17 Paikan Päällä - Kristiina
+* To: 10-12 IRC - Kristiina/Noora
+
 
 * Palautus 4: to 20.8. klo 23.59
+    * Vertaisarviointi tehtynä
     * Dokumentaatio: 100% kattava JavaDoc. Aloitettu toteutus- ja testausdokumentaatio.
     * Viikkoraportti numero 4
     * Ohjelma: Tietorakenteiden toteutus suurinpiirtein valmiina.
