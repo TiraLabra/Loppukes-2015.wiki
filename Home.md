@@ -1,7 +1,5 @@
 # Tietorakenteiden harjoitustyö loppukesä 2015
 
-## Ohjausta tällä viikolla Exactumin kakkoskerroksen kulmasohvalla/viereisillä tietokoneilla: ma klo 14-16 ja ke klo 15-17
-
 ## Ohjaajan sähköpostiosoite
 
 * tiralabra@gmail.com
