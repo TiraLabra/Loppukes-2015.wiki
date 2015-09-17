@@ -30,7 +30,7 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
 
 ## Arvosteluperusteet
  
-* Ohjelma: 28 p
+* Ohjelma: 34 p
    * Toimivuus 9 p
    * Testaus 11 p
    * Dokumentoiva koodi (JavaDoc sekä itsedokumentoiva) 7 p
